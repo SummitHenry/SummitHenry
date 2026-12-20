@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey there, I'm SummitHenry
 
-<!--
-**SummitHenry/SummitHenry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Exploring Haskell
 
-Here are some ideas to get you started:
+**Off-screen:** Enjoys hot sauce. Will happily debate editor themes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** Researcher · Kotlin & Android.
+
+**What I'm up to:** Around Santa Monica, United States; Learning Julia and Lua.
+
+**Interests:** clean code and CSS
+
+**Languages:** Speaks Russian
